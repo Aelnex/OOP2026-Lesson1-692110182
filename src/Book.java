@@ -1,6 +1,42 @@
 public class Book {
-    // ===== Part A - Lesson 1 (Task 2) =====
-    // Do NOT write a constructor in Part A.
+    String isbn;
+    String title;
+    String author;
+    int year;
+    boolean available = true;
+
+    Book(String isbn, String title, String author, int year) {
+        this.isbn = isbn;
+        this.title = title;
+        this.author = author;
+        this.year = year;
+        this.available = true;
+    }
+
+    Book(String title, String author, int year) {
+        this("N/A", title, author, year);
+    }
+
+    Book() {
+        this("N/A", "Untitled", "Unknown", 0);
+    }
+
+    void printInfo() {
+        System.out.println(title + " by " + author + " (" + year + ")");
+    }
+
+    boolean isAvailable() {
+        return available;
+    }
+
+    void borrow() {
+        available = false;
+    }
+
+    void returnBook() {
+        available = true;
+    }
+}
     // TODO 1: fields - String isbn, title, author; int year; boolean available = true
     // TODO 2: void printInfo()      prints exactly: Java Basics by Suda (2024)
     // TODO 3: boolean isAvailable() returns available

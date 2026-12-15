@@ -1,10 +1,13 @@
+// Task 3
 public class Product {
+    // Task 3: fields
     String code;
     String name;
     double price;
     int stock;
     String category;
 
+    // Task 4: constructors
     Product(String code, String name, double price, int stock, String category) {
         this.code = code;
         this.name = name;
@@ -21,6 +24,7 @@ public class Product {
         this("P000", "Unnamed", 0.0);
     }
 
+    // Task 3: methods
     void printInfo() {
         System.out.println(code + " " + name + " - " + price + " THB (stock: " + stock + ")");
     }
